@@ -1,0 +1,8 @@
+nltk
+ipykernel
+gensim
+pandas
+scikit-learn
+tensorflow
+numpy
+gensim
